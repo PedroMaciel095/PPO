@@ -4,7 +4,7 @@ public class ObjetoCases {
 
 	public static void main(String[] args) {
 		// Criando objetos da classe pessoa
-				Case case1 = new Case();
+				Case case1 = new Case(); 
 
 				// OBJETO1
 				case1.setCor("Cinza");
